@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/swiper-bundle.css" />
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div id="shadowBurger" class="shadow"></div>
+      <header class="header">
+        <div class="header-container">
+          <div class="header-left">
+            <a href="/">
+              <picture>
+                <source
+                  srcset="images/logo-mobile.svg"
+                  media="(max-width: 656px)"
+                  alt="DentistAm"
+                />
+                <img src="images/logo.svg" alt="DentistAm" />
+              </picture>
+            </a>
+            <span
+              >Американский <br />
+              стоматологический центр</span
+            >
+          </div>
+          <div class="header-center">
+            <div class="header-adress">
+              <a href="#">
+                <img src="images/map-header.png" alt="" />
+              </a>
+              <div class="header-adress-block">
+                <span>г. Москва, </span>
+                <p>ул. Перерва д. 39</p>
+              </div>
+            </div>
+          </div>
+          <div class="header-right">
+            <a href="tel:+79855357666">
+              <div class="header-right-icon">
+                <picture>
+                  <source
+                    srcset="images/phone-mobile.svg"
+                    media="(max-width: 992px)"
+                    alt="DentistAm"
+                  />
+                  <img src="images/phone-icon.svg" alt="" />
+                </picture>
+              </div>
+              <div class="header-right-block">
+                <div class="header-right-block-tel">
+                  +7 985 <span> 535 76 66</span>
+                </div>
+                <div class="header-right-block-text">Звоните в любое время</div>
+              </div>
+            </a>
+            <div id="burger" class="burger">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div id="burgerMenu" class="burger-menu">
+            <div class="burger-wrap">
+              <button id="closeBurger" type="button">X</button>
+              <div class="burger-body">
+                <ul>
+                  <li>
+                    <a href="#services">Услуги</a>
+                  </li>
+                  <li>
+                    <a href="#specialists">Специалисты</a>
+                  </li>
+                  <li>
+                    <a href="#principles">Принципы</a>
+                  </li>
+                  <li>
+                    <a href="#reviews">Отзывы</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <section class="hero">
+          <div class="container">
+            <div class="hero-wrap">
+              <div class="hero-left">
+                <div class="hero-left-img">
+                  <img src="images/hero-doctor.png" alt="" />
+                  <div class="hero-left-signature">
+                    <img src="images/signature.png" alt="" />
+                  </div>
+                  <div class="hero-left-name">
+                    <span>Бабаян Давид</span>
+                    <div class="hero-left-name-icon">
+                      <img src="images/user.svg" alt="" />
+                    </div>
+                  </div>
+
+                  <div class="hero-left-block">
+                    <span>Наша клиника скорее </span>
+                    <span>гостеприимный дом,</span>
+                    <p>чем официальное медицинское учреждение</p>
+                  </div>
+                  <div class="hero-left-circle">
+                    <img src="images/circle-bg.svg" alt="" />
+                  </div>
+                </div>
+              </div>
+              <div class="hero-right">
+                <h1>
+                  <span>АМЕРИКАНСКИЙ</span> СТОМАТОЛОГИЧЕСКИЙ ЦЕНТР «ДАНТИСТ»
+                </h1>
+                <p>
+                  <span>
+                    Обратившись к нам, Вы можете быть уверены, что Вас обслужат
+                  </span>
+                  <span class="pink-text">на высшем уровне,</span> и все Ваши
+                  проблемы с зубами останутся в прошлом.
+                </p>
+                <div class="hero-left-img img-mobile">
+                  <img src="images/hero-doctor.png" alt="" />
+                  <div class="hero-left-signature">
+                    <img src="images/signature.png" alt="" />
+                  </div>
+                  <div class="hero-left-name">
+                    <span>Бабаян Давид</span>
+                    <div class="hero-left-name-icon">
+                      <img src="images/user.svg" alt="" />
+                    </div>
+                  </div>
+                  <div class="hero-left-name hero-left-name-job">
+                    <span>главный врач клиники</span>
+                  </div>
+                  <div class="hero-left-block">
+                    <span>Наша клиника скорее </span>
+                    <span>гостеприимный дом,</span>
+                    <p>чем официальное медицинское учреждение</p>
+                  </div>
+                  <div class="hero-left-circle">
+                    <img src="images/circle-bg.svg" alt="" />
+                  </div>
+                </div>
+                <button>Записаться на прием</button>
+
+                <div class="hero-right-slider">
+                  <!-- Slider main container -->
+                  <div class="swiper swiper-hero">
+                    <!-- Additional required wrapper -->
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide slide-hero">
+                        <div class="slide-hero-block">
+                          <div class="slide-hero-img">
+                            <img src="images/tooth.png" alt="" />
+                          </div>
+                          <div class="slide-hero-info">
+                            <div class="slide-hero-info-text">
+                              Имплантация передних зубов
+                            </div>
+                            <p>
+                              Передние зубы представлены резцами <br />
+                              и клыками. Отличительной особенностью...
+                            </p>
+                            <a href="#">Читать полностью</a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide slide-hero">
+                        <div class="slide-hero-block">
+                          <div class="slide-hero-img">
+                            <img src="images/tooth.png" alt="" />
+                          </div>
+                          <div class="slide-hero-info">
+                            <div class="slide-hero-info-text">
+                              Имплантация передних зубов
+                            </div>
+                            <p>
+                              Передние зубы представлены резцами <br />
+                              и клыками. Отличительной особенностью...
+                            </p>
+                            <a href="#">Читать полностью</a>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="swiper-slide slide-hero">
+                        <div class="slide-hero-block">
+                          <div class="slide-hero-img">
+                            <img src="images/tooth.png" alt="" />
+                          </div>
+                          <div class="slide-hero-info">
+                            <div class="slide-hero-info-text">
+                              Имплантация передних зубов
+                            </div>
+                            <p>
+                              Передние зубы представлены резцами <br />
+                              и клыками. Отличительной особенностью...
+                            </p>
+                            <a href="#">Читать полностью</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="custom-btn-swiper btn-swiper-hero-prev">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="11"
+                      height="21"
+                      viewBox="0 0 11 21"
+                      fill="none"
+                    >
+                      <path
+                        d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                        fill="#E21F4D"
+                      />
+                    </svg>
+                  </div>
+                  <div class="custom-btn-swiper btn-swiper-hero-next">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="11"
+                      height="21"
+                      viewBox="0 0 11 21"
+                      fill="none"
+                    >
+                      <path
+                        d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                        fill="#E21F4D"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-bg">
+            <img src="images/bg-hero.png" alt="" />
+          </div>
+        </section>
+        <section id="services" class="services">
+          <div class="container">
+            <div class="services-subtitle subtitle">Наши услуги</div>
+            <h2>
+              Мы предлагаем <span> полное медицинское обслуживание </span> людям
+              с различными проблемами со здоровьем
+            </h2>
+          </div>
+          <div class="services-slider">
+            <div class="swiper swiper-services">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide slide-services">
+                  <div class="slide-services-img">
+                    <img src="images/services/tooth-1.png" alt="" />
+                  </div>
+                  <div class="slide-services-info">
+                    <div class="slide-services-info-title">Лечение зубов</div>
+                    <p>
+                      Залог здоровья зубов – своевременное лечение у
+                      стоматолога. Важно обратиться в клинику...
+                    </p>
+                    <div class="slide-services-info-buttons">
+                      <button>Записаться</button>
+                      <a href="#">Читать полностью</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide slide-services">
+                  <div class="slide-services-img">
+                    <img src="images/services/tooth-2.png" alt="" />
+                  </div>
+                  <div class="slide-services-info">
+                    <div class="slide-services-info-title">Удаление зубов</div>
+                    <p>
+                      Удаление зуба – это простая процедура, которая давно стала
+                      рутиной для стоматологов...
+                    </p>
+                    <div class="slide-services-info-buttons">
+                      <button>Записаться</button>
+                      <a href="#">Читать полностью</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide slide-services">
+                  <div class="slide-services-img">
+                    <img src="images/services/tooth-3.png" alt="" />
+                  </div>
+                  <div class="slide-services-info">
+                    <div class="slide-services-info-title">Зубная гигиена</div>
+                    <p>
+                      Профессиональная гигиена зубов – очистка всех поверхностей
+                      зуба от налета и отложений...
+                    </p>
+                    <div class="slide-services-info-buttons">
+                      <button>Записаться</button>
+                      <a href="#">Читать полностью</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide slide-services">
+                  <div class="slide-services-img">
+                    <img src="images/services/tooth-1.png" alt="" />
+                  </div>
+                  <div class="slide-services-info">
+                    <div class="slide-services-info-title">
+                      Имплантация зубов
+                    </div>
+                    <p>
+                      Титановый имплант устанавливается на место утраченного
+                      зуба и играет роль его корня...
+                    </p>
+                    <div class="slide-services-info-buttons">
+                      <button>Записаться</button>
+                      <a href="#">Читать полностью</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="swiper-slide slide-services">
+                  <div class="slide-services-img">
+                    <img src="images/services/tooth-1.png" alt="" />
+                  </div>
+                  <div class="slide-services-info">
+                    <div class="slide-services-info-title">Лечение зубов</div>
+                    <p>
+                      Залог здоровья зубов – своевременное лечение у
+                      стоматолога. Важно обратиться в клинику...
+                    </p>
+                    <div class="slide-services-info-buttons">
+                      <button>Записаться</button>
+                      <a href="#">Читать полностью</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="specialists-btn-row">
+                <div class="specialists-buttons">
+                  <div class="custom-btn-swiper swiper-services-prev">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="11"
+                      height="21"
+                      viewBox="0 0 11 21"
+                      fill="none"
+                    >
+                      <path
+                        d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                        fill="#E21F4D"
+                      />
+                    </svg>
+                  </div>
+                  <div class="custom-btn-swiper swiper-services-next">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="11"
+                      height="21"
+                      viewBox="0 0 11 21"
+                      fill="none"
+                    >
+                      <path
+                        d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                        fill="#E21F4D"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-pagination swiper-pagination-services"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="specialists" class="specialists">
+          <div class="specialists-wrapper">
+            <div class="specialists-row">
+              <div class="specialists-left">
+                <div class="subtitle">Наши специалисты</div>
+                <h2>
+                  <span class="pink-text">Познакомьтесь</span><br />
+                  с нашими <span>врачами</span>
+                </h2>
+              </div>
+              <div class="specialists-right">
+                <p>
+                  Наш административный и вспомогательный персонал
+                  <span>
+                    обладает всеми необходимыми навыками работы с людьми
+                  </span>
+                  и обучен, чтобы помочь вам со всеми медицинскими вопросами
+                </p>
+              </div>
+            </div>
+            <div class="specialists-slider">
+              <!-- Slider main container -->
+              <div class="swiper swiper-specialists">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper swiper-wrapper-specialists">
+                  <!-- Slides -->
+                  <div class="swiper-slide slide-specialists">
+                    <div class="slide-specialists-block">
+                      <div class="slide-specialists-img">
+                        <img src="images/specialists/doctor-1.png" alt="" />
+                      </div>
+                      <div class="slide-specialists-info">
+                        <div class="slide-specialists-name">
+                          Арзумаров Амаяк Аркадьевич
+                        </div>
+                        <div class="slide-specialists-directions">
+                          Врач-стоматолог ортопед, гнатолог
+                        </div>
+                        <p>
+                          Ведущий специалист клиники по съемному и несъемному
+                          протезированию
+                        </p>
+                        <a href="#">
+                          <span>Подробнее</span>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="11"
+                            height="21"
+                            viewBox="0 0 11 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                              fill="#E21F4D"
+                            />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide slide-specialists">
+                    <div class="slide-specialists-block">
+                      <div class="slide-specialists-img">
+                        <img src="images/specialists/doctor-2.png" alt="" />
+                      </div>
+                      <div class="slide-specialists-info">
+                        <div class="slide-specialists-name">
+                          Жвания Нала Анзоровна
+                        </div>
+                        <div class="slide-specialists-directions">
+                          Врач-стоматолог ортодонт
+                        </div>
+                        <p>
+                          Специалист по ортодонтическому лечению на всех видах
+                          брекет-систем взрослых и детей с 12 лет
+                        </p>
+                        <a href="#">
+                          <span>Подробнее</span>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="11"
+                            height="21"
+                            viewBox="0 0 11 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                              fill="#E21F4D"
+                            />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide slide-specialists">
+                    <div class="slide-specialists-block">
+                      <div class="slide-specialists-img">
+                        <img src="images/specialists/doctor-3.png" alt="" />
+                      </div>
+                      <div class="slide-specialists-info">
+                        <div class="slide-specialists-name">
+                          Арзуманов Андраник Аркадьевич
+                        </div>
+                        <div class="slide-specialists-directions">
+                          Врач-стоматолог ортодонт
+                        </div>
+                        <p>
+                          Специалист по ортодонтическому лечению на
+                          брекет-системах и элайнерах
+                        </p>
+                        <a href="#">
+                          <span>Подробнее</span>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="11"
+                            height="21"
+                            viewBox="0 0 11 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                              fill="#E21F4D"
+                            />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide slide-specialists">
+                    <div class="slide-specialists-block">
+                      <div class="slide-specialists-img">
+                        <img src="images/specialists/doctor-1.png" alt="" />
+                      </div>
+                      <div class="slide-specialists-info">
+                        <div class="slide-specialists-name">
+                          Арзумаров Амаяк Аркадьевич
+                        </div>
+                        <div class="slide-specialists-directions">
+                          Врач-стоматолог ортопед, гнатолог
+                        </div>
+                        <p>
+                          Ведущий специалист клиники по съемному и несъемному
+                          протезированию
+                        </p>
+                        <a href="#">
+                          <span>Подробнее</span>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="11"
+                            height="21"
+                            viewBox="0 0 11 21"
+                            fill="none"
+                          >
+                            <path
+                              d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                              fill="#E21F4D"
+                            />
+                          </svg>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="specialists-btn-row">
+                  <div class="specialists-buttons">
+                    <div class="custom-btn-swiper swiper-specialists-prev">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="11"
+                        height="21"
+                        viewBox="0 0 11 21"
+                        fill="none"
+                      >
+                        <path
+                          d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                          fill="#E21F4D"
+                        />
+                      </svg>
+                    </div>
+                    <div class="custom-btn-swiper swiper-specialists-next">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="11"
+                        height="21"
+                        viewBox="0 0 11 21"
+                        fill="none"
+                      >
+                        <path
+                          d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                          fill="#E21F4D"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  <div
+                    class="swiper-pagination swiper-pagination-specialists"
+                  ></div>
+                </div>
+              </div>
+            </div>
+            <button id="specialists-more" class="specialists-more">
+              Загрузить еще
+            </button>
+          </div>
+        </section>
+        <section id="principles" class="principles">
+          <div class="principles-wrapper">
+            <div class="principles-img">
+              <img src="images/principles/women.png" alt="" />
+              <div class="principles-img-circle">
+                <img src="images/principles/circle-principles.svg" alt="" />
+              </div>
+              <div class="principles-img-star-1">
+                <img src="images/principles/principles-star-1.png" alt="" />
+              </div>
+              <div class="principles-img-star-2">
+                <img src="images/principles/principles-star-2.png" alt="" />
+              </div>
+              <div class="principles-img-star-3">
+                <img src="images/principles/principles-star-3.png" alt="" />
+              </div>
+            </div>
+            <div class="principles-block">
+              <div class="subtitle">Наши принципы</div>
+              <h2>
+                Улучшите
+                <span class="pink-text"> качество вашей жизни, </span>
+                <span>благодаря лучшему здоровью</span>
+              </h2>
+              <div class="principles-list">
+                <div class="principles-item">
+                  <div class="principles-item-icon">
+                    <img src="images/principles/icon-1.png" alt="" />
+                  </div>
+                  <p>
+                    <span> Во главе всего стоит пациент</span> и его здоровье —
+                    это главное правило нашего центра.
+                  </p>
+                </div>
+                <div class="principles-item">
+                  <div class="principles-item-icon">
+                    <img src="images/principles/icon-2.png" alt="" />
+                  </div>
+                  <p>
+                    Качественные услуги стоматологической клиники — <br />
+                    <span>
+                      это лишь малая часть того, что <br />
+                      мы можем предложить
+                    </span>
+                    нашим пациентам.
+                  </p>
+                </div>
+                <div class="principles-item">
+                  <div class="principles-item-icon">
+                    <img src="images/principles/icon-3.png" alt="" />
+                  </div>
+                  <p>
+                    <span>
+                      Все работы наших докторов разбираются <br />
+                      на консилиуме
+                    </span>
+                    стоматологов с подробностями <br />
+                    Вашей клинической ситуации
+                  </p>
+                </div>
+                <div class="principles-item">
+                  <div class="principles-item-icon">
+                    <img src="images/principles/icon-4.png" alt="" />
+                  </div>
+                  <p>
+                    <span> Два уровня проверки стерилизации </span> и учет
+                    <br />
+                    всей документации о стерилизации позволяют <br />нам
+                    уверенно проводить все манипуляции.
+                  </p>
+                </div>
+              </div>
+              <button>Записаться на прием</button>
+            </div>
+          </div>
+        </section>
+        <section id="reviews" class="reviews">
+          <div class="reviews-wrapper">
+            <div class="reviews-row">
+              <div class="reviews-row-left">
+                <div class="subtitle">Отзывы</div>
+                <h2><span>Вдохновляющие</span> истории</h2>
+                <div class="reviews-tabs">
+                  <div class="reviews-tabs-tab">Все</div>
+                  <div class="reviews-tabs-tab">Читать отзывы</div>
+                  <div class="reviews-tabs-tab active">Смотреть отзывы</div>
+                </div>
+              </div>
+              <div class="reviews-row-right">
+                <span>Отзывы о клинике на популярных порталах</span>
+                <div class="reviews-links">
+                  <a href="#">
+                    <img src="images/reviews/icon-1.png" alt="" />
+                  </a>
+                  <a href="#">
+                    <img src="images/reviews/icon-2.png" alt="" />
+                  </a>
+                  <a href="#">
+                    <img src="images/reviews/icon-3.png" alt="" />
+                  </a>
+                  <a href="#">
+                    <img src="images/reviews/icon-4.png" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="reviews-slider">
+              <div class="swiper mySwiper2-reviews">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                  <div class="swiper-slide">
+                    <img src="images/reviews/reviews-1.png" />
+                  </div>
+                </div>
+              </div>
+              <div class="mySwiper-reviews-block">
+                <div thumbsSlider="" class="swiper mySwiper-reviews">
+                  <div class="swiper-wrapper swiper-wrapper-mySwiper2">
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="avatar">
+                        <img src="images/reviews/avatar.png" alt="" />
+                      </div>
+                      <div class="swiper-slide-text">
+                        <span>Алена</span>
+                        <p>г. Москва</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="custom-btn-swiper swiper-button-next-reviews">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="11"
+                    height="21"
+                    viewBox="0 0 11 21"
+                    fill="none"
+                  >
+                    <path
+                      d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                      fill="#E21F4D"
+                    />
+                  </svg>
+                </div>
+                <div class="custom-btn-swiper swiper-button-prev-reviews">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="11"
+                    height="21"
+                    viewBox="0 0 11 21"
+                    fill="none"
+                  >
+                    <path
+                      d="M2.53503 1.07601L10.4493 9.48836C10.6707 9.76508 10.8367 10.0971 10.8367 10.3739C10.8367 10.7059 10.6707 11.038 10.4493 11.3147L2.53503 19.7271C2.03693 20.2805 1.20676 20.2805 0.653319 19.7824C0.0998743 19.2843 0.0998743 18.4542 0.597974 17.9007L7.68206 10.3739L0.597974 2.90237C0.0998743 2.34893 0.0998743 1.51876 0.653319 1.02066C1.20676 0.522561 2.03693 0.522561 2.53503 1.07601Z"
+                      fill="#E21F4D"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="reviews-mobile-wrap">
+              <div class="reviews-mobile-blocks">
+                <div class="reviews-mobile-block">
+                  <img src="images/reviews/reviews-1.png" alt="" />
+                </div>
+                <div class="reviews-mobile-block">
+                  <img src="images/reviews/reviews-1.png" alt="" />
+                </div>
+                <div class="reviews-mobile-block">
+                  <img src="images/reviews/reviews-1.png" alt="" />
+                </div>
+              </div>
+              <button id="reviewsMore" type="button">
+                <span>Загрузить еще</span>
+                <svg
+                  width="15"
+                  height="14"
+                  viewBox="0 0 15 14"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M7.12017 4.34C6.36371 4.34025 5.6277 4.58558 5.02237 5.03923C4.41705 5.49288 3.97498 6.13043 3.7624 6.8564C3.54981 7.58237 3.57815 8.35767 3.84316 9.06618C4.10818 9.77469 4.59561 10.3783 5.23244 10.7865C5.86927 11.1948 6.62122 11.3857 7.37568 11.3307C8.13013 11.2758 8.84647 10.9779 9.4174 10.4816C9.98833 9.98537 10.3831 9.31751 10.5426 8.57807C10.7022 7.83863 10.6178 7.0674 10.3023 6.37992C10.2675 6.29623 10.2665 6.20231 10.2996 6.11794C10.3327 6.03356 10.3972 5.9653 10.4795 5.92751C10.5619 5.88973 10.6557 5.88536 10.7412 5.91534C10.8268 5.94532 10.8973 6.0073 10.9381 6.08825C11.3167 6.91328 11.4178 7.83878 11.2263 8.7261C11.0348 9.61343 10.5609 10.4148 9.87574 11.0103C9.19055 11.6057 8.33088 11.9631 7.42552 12.0289C6.52015 12.0948 5.61782 11.8655 4.85367 11.3755C4.08953 10.8855 3.50471 10.1611 3.18681 9.31085C2.86891 8.46057 2.83504 7.53019 3.09028 6.65905C3.34553 5.78792 3.87613 5.02292 4.60263 4.47866C5.32913 3.93439 6.21241 3.64014 7.12017 3.64V4.34Z"
+                    fill="#E21F4D"
+                  />
+                  <path
+                    d="M7.12012 5.36617V2.61342C7.12017 2.58019 7.12969 2.54766 7.14756 2.51964C7.16542 2.49162 7.1909 2.46926 7.22101 2.45519C7.25111 2.44111 7.2846 2.4359 7.31756 2.44017C7.35052 2.44443 7.38158 2.45799 7.40712 2.47926L9.05912 3.85476C9.07883 3.87118 9.09469 3.89174 9.10558 3.91497C9.11647 3.93821 9.12211 3.96355 9.12211 3.98921C9.12211 4.01487 9.11647 4.04022 9.10558 4.06345C9.09469 4.08669 9.07883 4.10725 9.05912 4.12367L7.40712 5.50034C7.38154 5.52164 7.35043 5.53521 7.31742 5.53945C7.2844 5.54369 7.25087 5.53843 7.22074 5.52428C7.19062 5.51014 7.16515 5.48769 7.14732 5.45959C7.1295 5.43148 7.12006 5.39887 7.12012 5.36559V5.36617Z"
+                    fill="#E21F4D"
+                  />
+                </svg>
+              </button>
+
+              <div class="reviews-row-right reviews-row-right-mobile">
+                <span>Отзывы о клинике на популярных порталах</span>
+                <div class="reviews-links">
+                  <a href="#">
+                    <img src="images/reviews/icon-1.png" alt="" />
+                  </a>
+                  <a href="#">
+                    <img src="images/reviews/icon-2.png" alt="" />
+                  </a>
+                  <a href="#">
+                    <img src="images/reviews/icon-3.png" alt="" />
+                  </a>
+                  <a href="#">
+                    <img src="images/reviews/icon-4.png" alt="" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer-wrapper">
+          <h2><span>Удобное</span> расположение</h2>
+          <p class="desc-text">
+            Деятельность центра
+            <span
+              >направлена не только на восстановление жевательной <br />функцию
+              зубов,</span
+            >
+            а и на обеспечение в полной мере их эстетики.
+          </p>
+          <div class="footer-wrap">
+            <div class="footer-wrap-left footer-desc">
+              <div class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/tg.svg" alt="" />
+                </div>
+                <span
+                  >г. Москва, м. Братиславская, <br />
+                  ул. Перерва, д. 39, 2 этаж</span
+                >
+              </div>
+              <a href="tel:+74993946030" class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/phone.svg" alt="" />
+                </div>
+                <span>+7 499 394 60 30</span>
+              </a>
+              <a href="#">Полезные статьи</a>
+              <a href="#">Правовая информация</a>
+            </div>
+            <div class="footer-block footer-mobile">
+              <div class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/tg.svg" alt="" />
+                </div>
+                <span
+                  >г. Москва, м. Братиславская, <b> ул. Перерва, д. 39, </b> 2
+                  этаж</span
+                >
+              </div>
+              <a href="tel:+74993946030" class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/phone.svg" alt="" />
+                </div>
+                <span>Звоните нам в любое время <b> +7 499 394 60 30</b></span>
+              </a>
+              <a href="#" class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/wt.svg" alt="" />
+                </div>
+                <span>Напишите нам в <b>WhatsApp</b> по любым вопросам </span>
+              </a>
+              <div class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/time.svg" alt="" />
+                </div>
+                <span>Будни 09:00—21:00 Выходные 10:00—20:00</span>
+              </div>
+            </div>
+            <div class="footer-wrap-center">
+              <div class="map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1338.282609060993!2d37.745580970031206!3d55.65918151008216!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x414ab41236deeaa5%3A0xf3e45acd44067c9f!2z0YPQuy4g0J_QtdGA0LXRgNCy0LAsIDM5LCDQnNC-0YHQutCy0LAsIDEwOTM0MQ!5e0!3m2!1sru!2sru!4v1754516049586!5m2!1sru!2sru"
+                  width="600"
+                  height="450"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+            <div class="footer-wrap-right footer-desc">
+              <a href="#" class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/wt.svg" alt="" />
+                </div>
+                <span>Напишите нам в WhatsApp</span>
+              </a>
+              <div class="footer-item">
+                <div class="footer-item-icon">
+                  <img src="images/time.svg" alt="" />
+                </div>
+                <span
+                  >Пн-Пт 09:00—21:00 <br />
+                  Сб-Вс 10:00—20:00</span
+                >
+              </div>
+              <a href="#">Сертификаты сотрудников</a>
+              <a href="#">Политика конфиденциальности</a>
+            </div>
+            <div class="footer-block-bottom footer-mobile">
+              <div class="footer-block-row">
+                <a href="/" class="logo">
+                  <img src="images/logo-mobile.svg" alt="" />
+                </a>
+                <a class="footer-block-tel" href="tel:+74993946030">
+                  <img src="images/phone.svg" alt="" />
+                  <span>+7 499 394 60 30</span>
+                </a>
+              </div>
+              <div class="footer-block-row">
+                <a href="#"> Полезные статьи </a>
+                <a href="#"> Политика конфиденциальности </a>
+              </div>
+              <div class="footer-block-row">
+                <a href="#"> Правовая информация </a>
+                <a href="#"> Сертификаты сотрудников </a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bg">
+            <img src="images/footer-bg.png" alt="" />
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+  <script src="assets/js/swiper-bundle.js"></script>
+  <script src="assets/js/main.js"></script>
+</html>

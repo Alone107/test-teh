@@ -1,0 +1,21 @@
+@font-face {
+  font-family: Font Awesome 6 Pro;
+  font-weight: 400;
+  font-style: normal;
+  src: local("Font Awesome 6 Pro"),
+    url("../../fonts/Font\ Awesome\ 6\ Pro\ Regular.woff2") format("woff2"),
+    url("../../fonts/Font\ Awesome\ 6\ Pro\ Regular.woff") format("woff"),
+    url("../../fonts/Font\ Awesome\ 6\ Pro\ Regular.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Lonely Armadillo;
+  font-weight: 700;
+  font-style: normal;
+  src: local("Lonely Armadillo"),
+    url("../../fonts/Lonely\ Armadillo\ Bold.woff2") format("woff2"),
+    url("../../fonts/Lonely\ Armadillo\ Bold.woff") format("woff"),
+    url("../../fonts/Lonely\ Armadillo\ Bold.ttf ") format("truetype");
+  font-display: swap;
+}
